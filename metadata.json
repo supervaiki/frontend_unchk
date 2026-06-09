@@ -1,0 +1,6 @@
+{
+  "name": "SIGU-UNCHK Portal",
+  "description": "Système d'Information de Gestion Universitaire Intégré pour l'UNCHK, fournissant l'authentification JWT et la gestion complète des étudiants, planifications, administrations, budgets, insertions et communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
